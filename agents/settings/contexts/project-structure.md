@@ -3,7 +3,7 @@
 This document describes the architecture and directory layout of the data-helpers library.
 
 See also: [`AGENTS.md`](../AGENTS.md) for the full project overview,
-[`agents/testing.md`](testing.md) for test architecture.
+[`agents/settings/contexts/testing.md`](testing.md) for test architecture.
 
 ## Overview
 

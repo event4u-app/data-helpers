@@ -2,7 +2,7 @@
 
 This document describes the testing architecture, conventions, and commands for the data-helpers library.
 
-See also: [`agents/quality-tools.md`](quality-tools.md) for quality tooling,
+See also: [`agents/settings/contexts/quality-tools.md`](quality-tools.md) for quality tooling,
 [`AGENTS.md`](../AGENTS.md) for the full project overview.
 
 ## Test Framework
