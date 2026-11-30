@@ -68,3 +68,21 @@ auth.json
 
 # documentation testing
 /starlight-debug-code.php
+
+# Agent artefacts — local-only (agent-config hygiene).
+# Shared: ADRs/decisions, config (overrides, settings, knowledge, curated
+# memory) and active roadmaps in agents/roadmaps/. Everything else agents
+# write under agents/ — evidence, council/arena runs, reviews, analysis,
+# maps, drafts, plans, archived/parked roadmaps, the roadmap dashboard —
+# stays on the machine and is never committed.
+/agents/*
+!/agents/.gitkeep
+!/agents/adrs/
+!/agents/decisions/
+!/agents/overrides/
+!/agents/settings/
+!/agents/knowledge/
+!/agents/memory/
+!/agents/roadmaps/
+/agents/roadmaps/*/
+/agents/settings/.agent-user.yml

@@ -2,7 +2,7 @@
 
 This document describes the quality tooling used in the data-helpers library: PHPStan, Rector, and ECS.
 
-See also: [`agents/testing.md`](testing.md) for the test framework,
+See also: [`agents/settings/contexts/testing.md`](testing.md) for the test framework,
 [`.github/copilot-instructions.md`](../.github/copilot-instructions.md) for coding standards.
 
 ## Overview

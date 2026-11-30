@@ -21,7 +21,7 @@ task or feature that an agent should implement.
    the file follows this template and suggest improvements if it doesn't (e.g., missing checkboxes,
    no acceptance criteria, no quality gates). Fix the file before starting the work.
 10. **Keep docs up to date:** If your changes affect something documented in an agent file (e.g.,
-    `agents/testing.md`, `agents/quality-tools.md`), update that file to reflect the new state.
+    `agents/settings/contexts/testing.md`, `agents/settings/contexts/quality-tools.md`), update that file to reflect the new state.
 11. **Folder structure:** Structural documentation (architecture, systems, conventions) lives directly
     in the `agents/` folder. Roadmaps and change instructions live in `agents/roadmaps/`. If the
     current structure doesn't match, reorganize it.

@@ -118,7 +118,7 @@ Use `PHP=8.2` or `PHP=8.3` to override, e.g. `task test:run PHP=8.2`.
 
 ### Test Framework: Pest
 
-All tests are written in **Pest** syntax. See [`agents/testing.md`](agents/testing.md) for full details.
+All tests are written in **Pest** syntax. See [`agents/settings/contexts/testing.md`](agents/settings/contexts/testing.md) for full details.
 
 ### Test Suites (defined in `phpunit.xml`)
 
@@ -163,7 +163,7 @@ task test:matrix          # Complete test matrix (all combinations)
 ## Quality Tools
 
 PHPStan, ECS, and Rector run directly via vendor binaries inside Docker containers.
-See [`agents/quality-tools.md`](agents/quality-tools.md) for full details.
+See [`agents/settings/contexts/quality-tools.md`](agents/settings/contexts/quality-tools.md) for full details.
 
 ### Quality Commands
 
@@ -319,13 +319,13 @@ When making changes, **always** follow this checklist before considering the wor
 
 ## Additional Documentation
 
-| Document                             | Topic                               |
-|--------------------------------------|-------------------------------------|
-| `.github/copilot-instructions.md`    | Full coding standards & conventions |
-| `agents/quality-tools.md`            | Quality tooling details             |
-| `agents/testing.md`                  | Testing architecture & conventions  |
-| `agents/project-structure.md`        | Project structure & architecture    |
-| `agents/roadmaps/template.md`        | Template for agent task files       |
-| `starlight/src/content/docs/`        | Full library documentation          |
-| `README.md`                          | Library overview and usage examples |
-| `CONTRIBUTING.md`                    | Contributing guidelines             |
+| Document                                        | Topic                               |
+|-------------------------------------------------|-------------------------------------|
+| `.github/copilot-instructions.md`               | Full coding standards & conventions |
+| `agents/settings/contexts/quality-tools.md`     | Quality tooling details             |
+| `agents/settings/contexts/testing.md`           | Testing architecture & conventions  |
+| `agents/settings/contexts/project-structure.md` | Project structure & architecture    |
+| `agents/roadmaps/template.md`                   | Template for agent task files       |
+| `starlight/src/content/docs/`                   | Full library documentation          |
+| `README.md`                                     | Library overview and usage examples |
+| `CONTRIBUTING.md`                               | Contributing guidelines             |
